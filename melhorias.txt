@@ -1,0 +1,8 @@
+  1. Adicionar id_operacao para agrupar as duas pontas da arbitragem (e não analisar linhas soltas).
+  2. Unificar data/hora em dt_hr_aposta e dt_hr_evento + criar min_ate_evento automático.
+  3. Separar liga e periodo em colunas próprias (hoje isso parece embutido em EVENTO/MERCADO).
+  4. Padronizar status com lista fixa (GREEN, RED, REEMBOLSADO, EM_ABERTO, CASH_OUT), evitando variações de texto. 
+  5. Criar lucro_liquido_operacao e roi_operacao no nível da operação (não só da linha).
+  6. Adicionar flags de regra: flag_margem_ok (>=2.5%), flag_tempo_ok (>=10m), flag_liga_bloqueada (A-League).     
+  7. Adicionar motivo_rejeicao para auditoria rápida quando uma regra falhar.
+  8. Para calibração histórica, ter uma coluna resultado_calibracao que ignore Cash Out e Reembolsado.

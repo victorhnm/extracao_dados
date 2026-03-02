@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simulação de Arbitragem Esportiva"
+  short_description: "Extracao de PDF + filtro oficial + ranking Top 3"
+  default_prompt: "Use $arbitragem-esportiva-simulacao para extrair oportunidades de surebet em PDF, validar por regras_db.csv (margem minima 2.5% e T-10min), calcular stakes e retornar Top 3 em portugues."

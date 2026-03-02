@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "input_file": "synthetic-surebets.pdf",
+    "extraction_engine": "synthetic",
+    "generated_at": "2026-02-26T18:00:00Z",
+    "raw_block_count": 4
+  },
+  "opportunities": [
+    {
+      "opportunity_id": "opp-001",
+      "evento": "Arsenal vs Chelsea",
+      "esporte": "Futebol",
+      "liga": "Premier League (Inglaterra)",
+      "mercado": "Resultado (vencedor)",
+      "linha": null,
+      "inicio_evento": "26/02/2026 21:30",
+      "lucro_bruto_pdf_pct": 3.4,
+      "bookmakers": [
+        {
+          "casa": "Bet365",
+          "selecao": "Arsenal",
+          "odd": 2.18,
+          "stake": null,
+          "stake_max": 900,
+          "confianca_limite": "confirmado"
+        },
+        {
+          "casa": "Pinnacle",
+          "selecao": "Chelsea",
+          "odd": 2.35,
+          "stake": null,
+          "stake_max": 950,
+          "confianca_limite": "confirmado"
+        }
+      ],
+      "missing_fields": [],
+      "raw_block": "Arsenal vs Chelsea\nLiga: Premier League (Inglaterra)\nMercado: Resultado (vencedor)\nInicio: 26/02/2026 21:30"
+    },
+    {
+      "opportunity_id": "opp-002",
+      "evento": "Lakers vs Celtics",
+      "esporte": "Basquete",
+      "liga": "NBA (EUA)",
+      "mercado": "Totais de Pontos (Over/Under)",
+      "linha": "225.5",
+      "inicio_evento": "26/02/2026 20:55",
+      "lucro_bruto_pdf_pct": 2.9,
+      "bookmakers": [
+        {
+          "casa": "BookA",
+          "selecao": "Over 225.5",
+          "odd": 2.04,
+          "stake": null,
+          "stake_max": null,
+          "confianca_limite": "desconhecida"
+        },
+        {
+          "casa": "BookB",
+          "selecao": "Under 225.5",
+          "odd": 2.05,
+          "stake": null,
+          "stake_max": 300,
+          "confianca_limite": "confirmado"
+        }
+      ],
+      "missing_fields": [],
+      "raw_block": "Lakers vs Celtics\nLiga: NBA (EUA)\nMercado: Totais de Pontos (Over/Under)\nInicio: 26/02/2026 20:55"
+    },
+    {
+      "opportunity_id": "opp-003",
+      "evento": "Sydney FC vs Melbourne City",
+      "esporte": "Futebol",
+      "liga": "Australia A-League",
+      "mercado": "Resultado (vencedor)",
+      "linha": null,
+      "inicio_evento": "26/02/2026 23:00",
+      "lucro_bruto_pdf_pct": 3.1,
+      "bookmakers": [
+        {
+          "casa": "BookX",
+          "selecao": "Sydney FC",
+          "odd": 2.22,
+          "stake": null,
+          "stake_max": 1000,
+          "confianca_limite": "confirmado"
+        },
+        {
+          "casa": "BookY",
+          "selecao": "Melbourne City",
+          "odd": 2.29,
+          "stake": null,
+          "stake_max": 1000,
+          "confianca_limite": "confirmado"
+        }
+      ],
+      "missing_fields": [],
+      "raw_block": "Sydney FC vs Melbourne City\nLiga: Australia A-League\nMercado: Resultado (vencedor)\nInicio: 26/02/2026 23:00"
+    },
+    {
+      "opportunity_id": "opp-004",
+      "evento": "Inter vs Milan",
+      "esporte": "Futebol",
+      "liga": "Serie A (Italia)",
+      "mercado": "Resultado (vencedor)",
+      "linha": null,
+      "inicio_evento": "26/02/2026 19:00",
+      "lucro_bruto_pdf_pct": 2.0,
+      "bookmakers": [
+        {
+          "casa": "BookM",
+          "selecao": "Inter",
+          "odd": 1.88,
+          "stake": null,
+          "stake_max": 900,
+          "confianca_limite": "confirmado"
+        },
+        {
+          "casa": "BookN",
+          "selecao": "Milan",
+          "odd": 1.90,
+          "stake": null,
+          "stake_max": 900,
+          "confianca_limite": "confirmado"
+        }
+      ],
+      "missing_fields": [],
+      "raw_block": "Inter vs Milan\nLiga: Serie A (Italia)\nMercado: Resultado (vencedor)\nInicio: 26/02/2026 19:00"
+    }
+  ]
+}

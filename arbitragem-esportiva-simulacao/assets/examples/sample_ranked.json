@@ -1,0 +1,268 @@
+{
+  "metadata": {
+    "generated_at": "2026-02-26T17:04:59",
+    "bankroll": 1000.0,
+    "rules_file": "arbitragem-esportiva-simulacao/references/regras_db.csv"
+  },
+  "thresholds": {
+    "margin_min_pct": 2.5,
+    "time_min_minutes": 10.0
+  },
+  "summary": {
+    "total": 4,
+    "aprovadas": 0,
+    "cuidado": 1,
+    "rejeitadas": 3,
+    "ranking_count": 1
+  },
+  "message": null,
+  "opportunities": [
+    {
+      "opportunity_id": "opp-001",
+      "evento": "Arsenal vs Chelsea",
+      "status": "CUIDADO",
+      "motivo": "Lucro do PDF diverge da margem calculada",
+      "margem_pct": 11.5752,
+      "lucro_bruto_pdf_pct": 3.4,
+      "lucro_minimo": 128.0,
+      "minutes_to_start": 265.01,
+      "bookmakers": [
+        {
+          "casa": "Bet365",
+          "selecao": "Arsenal",
+          "odd": 2.18,
+          "stake": null,
+          "stake_max": 900,
+          "confianca_limite": "confirmado"
+        },
+        {
+          "casa": "Pinnacle",
+          "selecao": "Chelsea",
+          "odd": 2.35,
+          "stake": null,
+          "stake_max": 950,
+          "confianca_limite": "confirmado"
+        }
+      ],
+      "stakes": [
+        520.0,
+        480.0
+      ],
+      "flags": [
+        "conflito_pdf_calculo"
+      ],
+      "warnings": [
+        "Lucro do PDF diverge da margem calculada"
+      ],
+      "rejections": [],
+      "score_components": {
+        "margin_score": 1.0,
+        "completeness_score": 1.0,
+        "stability_score": 0.6,
+        "time_score": 1.0
+      },
+      "score_final": 0.92
+    },
+    {
+      "opportunity_id": "opp-003",
+      "evento": "Sydney FC vs Melbourne City",
+      "status": "REJEITAR",
+      "motivo": "Liga bloqueada pela regra operacional",
+      "margem_pct": 11.2868,
+      "lucro_bruto_pdf_pct": 3.1,
+      "lucro_minimo": 122.1,
+      "minutes_to_start": 355.01,
+      "bookmakers": [
+        {
+          "casa": "BookX",
+          "selecao": "Sydney FC",
+          "odd": 2.22,
+          "stake": null,
+          "stake_max": 1000,
+          "confianca_limite": "confirmado"
+        },
+        {
+          "casa": "BookY",
+          "selecao": "Melbourne City",
+          "odd": 2.29,
+          "stake": null,
+          "stake_max": 1000,
+          "confianca_limite": "confirmado"
+        }
+      ],
+      "stakes": [
+        510.0,
+        490.0
+      ],
+      "flags": [
+        "combinacao_invalida",
+        "conflito_pdf_calculo",
+        "liga_bloqueada"
+      ],
+      "warnings": [
+        "Lucro do PDF diverge da margem calculada"
+      ],
+      "rejections": [
+        "Combinacao esporte/liga/mercado fora da matriz ativa",
+        "Liga bloqueada pela regra operacional"
+      ],
+      "score_components": {
+        "margin_score": 1.0,
+        "completeness_score": 1.0,
+        "stability_score": 0.0,
+        "time_score": 1.0
+      },
+      "score_final": 0.8
+    },
+    {
+      "opportunity_id": "opp-002",
+      "evento": "Lakers vs Celtics",
+      "status": "REJEITAR",
+      "motivo": "Margem abaixo do minimo operacional",
+      "margem_pct": 2.1999,
+      "lucro_bruto_pdf_pct": 2.9,
+      "lucro_minimo": 20.0,
+      "minutes_to_start": 230.01,
+      "bookmakers": [
+        {
+          "casa": "BookA",
+          "selecao": "Over 225.5",
+          "odd": 2.04,
+          "stake": null,
+          "stake_max": null,
+          "confianca_limite": "desconhecida"
+        },
+        {
+          "casa": "BookB",
+          "selecao": "Under 225.5",
+          "odd": 2.05,
+          "stake": null,
+          "stake_max": 300,
+          "confianca_limite": "confirmado"
+        }
+      ],
+      "stakes": [
+        500.0,
+        500.0
+      ],
+      "flags": [
+        "conflito_pdf_calculo",
+        "limite_insuficiente",
+        "limite_nao_confiavel",
+        "margem_insuficiente"
+      ],
+      "warnings": [
+        "Limite de stake nao visivel/confiavel",
+        "Lucro do PDF diverge da margem calculada"
+      ],
+      "rejections": [
+        "Limite maximo insuficiente para cobrir stake",
+        "Margem abaixo do minimo operacional"
+      ],
+      "score_components": {
+        "margin_score": 0.0,
+        "completeness_score": 1.0,
+        "stability_score": 0.0,
+        "time_score": 1.0
+      },
+      "score_final": 0.3
+    },
+    {
+      "opportunity_id": "opp-004",
+      "evento": "Inter vs Milan",
+      "status": "REJEITAR",
+      "motivo": "Margem abaixo do minimo operacional",
+      "margem_pct": -5.8231,
+      "lucro_bruto_pdf_pct": 2.0,
+      "lucro_minimo": -59.5,
+      "minutes_to_start": 115.01,
+      "bookmakers": [
+        {
+          "casa": "BookM",
+          "selecao": "Inter",
+          "odd": 1.88,
+          "stake": null,
+          "stake_max": 900,
+          "confianca_limite": "confirmado"
+        },
+        {
+          "casa": "BookN",
+          "selecao": "Milan",
+          "odd": 1.9,
+          "stake": null,
+          "stake_max": 900,
+          "confianca_limite": "confirmado"
+        }
+      ],
+      "stakes": [
+        505.0,
+        495.0
+      ],
+      "flags": [
+        "conflito_pdf_calculo",
+        "margem_insuficiente"
+      ],
+      "warnings": [
+        "Lucro do PDF diverge da margem calculada"
+      ],
+      "rejections": [
+        "Margem abaixo do minimo operacional"
+      ],
+      "score_components": {
+        "margin_score": 0.0,
+        "completeness_score": 1.0,
+        "stability_score": 0.0,
+        "time_score": 0.958414
+      },
+      "score_final": 0.297921
+    }
+  ],
+  "ranking_top": [
+    {
+      "opportunity_id": "opp-001",
+      "evento": "Arsenal vs Chelsea",
+      "status": "CUIDADO",
+      "motivo": "Lucro do PDF diverge da margem calculada",
+      "margem_pct": 11.5752,
+      "lucro_bruto_pdf_pct": 3.4,
+      "lucro_minimo": 128.0,
+      "minutes_to_start": 265.01,
+      "bookmakers": [
+        {
+          "casa": "Bet365",
+          "selecao": "Arsenal",
+          "odd": 2.18,
+          "stake": null,
+          "stake_max": 900,
+          "confianca_limite": "confirmado"
+        },
+        {
+          "casa": "Pinnacle",
+          "selecao": "Chelsea",
+          "odd": 2.35,
+          "stake": null,
+          "stake_max": 950,
+          "confianca_limite": "confirmado"
+        }
+      ],
+      "stakes": [
+        520.0,
+        480.0
+      ],
+      "flags": [
+        "conflito_pdf_calculo"
+      ],
+      "warnings": [
+        "Lucro do PDF diverge da margem calculada"
+      ],
+      "rejections": [],
+      "score_components": {
+        "margin_score": 1.0,
+        "completeness_score": 1.0,
+        "stability_score": 0.6,
+        "time_score": 1.0
+      },
+      "score_final": 0.92
+    }
+  ]
+}

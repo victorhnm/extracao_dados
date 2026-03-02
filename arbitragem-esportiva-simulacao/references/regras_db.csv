@@ -1,0 +1,135 @@
+id,esporte,liga_contexto,mercado_permitido,status,regra_extra,origem
+1,Futebol,Premier League (Inglaterra),Chutes a gol,ATIVA,,imagem-veterano
+2,Futebol,Premier League (Inglaterra),Finalizacoes,ATIVA,,imagem-veterano
+3,Futebol,Premier League (Inglaterra),Escanteios,ATIVA,,imagem-veterano
+4,Futebol,Premier League (Inglaterra),Gols,ATIVA,,imagem-veterano
+5,Futebol,Premier League (Inglaterra),Resultado (vencedor),ATIVA,,imagem-veterano
+6,Futebol,Premier League (Inglaterra),Handicap,ATIVA,,imagem-veterano
+7,Futebol,Premier League (Inglaterra),Cartoes (apenas totais),ATIVA,,imagem-veterano
+8,Futebol,Bundesliga (Alemanha),Chutes a gol,ATIVA,,imagem-veterano
+9,Futebol,Bundesliga (Alemanha),Finalizacoes,ATIVA,,imagem-veterano
+10,Futebol,Bundesliga (Alemanha),Escanteios,ATIVA,,imagem-veterano
+11,Futebol,Bundesliga (Alemanha),Gols,ATIVA,,imagem-veterano
+12,Futebol,Bundesliga (Alemanha),Resultado (vencedor),ATIVA,,imagem-veterano
+13,Futebol,Bundesliga (Alemanha),Handicap,ATIVA,,imagem-veterano
+14,Futebol,Bundesliga (Alemanha),Cartoes (apenas totais),ATIVA,,imagem-veterano
+15,Futebol,Ligue 1 (Franca),Chutes a gol,ATIVA,,imagem-veterano
+16,Futebol,Ligue 1 (Franca),Finalizacoes,ATIVA,,imagem-veterano
+17,Futebol,Ligue 1 (Franca),Escanteios,ATIVA,,imagem-veterano
+18,Futebol,Ligue 1 (Franca),Gols,ATIVA,,imagem-veterano
+19,Futebol,Ligue 1 (Franca),Resultado (vencedor),ATIVA,,imagem-veterano
+20,Futebol,Ligue 1 (Franca),Handicap,ATIVA,,imagem-veterano
+21,Futebol,Ligue 1 (Franca),Cartoes (apenas totais),ATIVA,,imagem-veterano
+22,Futebol,Serie A (Italia),Chutes a gol,ATIVA,,imagem-veterano
+23,Futebol,Serie A (Italia),Finalizacoes,ATIVA,,imagem-veterano
+24,Futebol,Serie A (Italia),Escanteios,ATIVA,,imagem-veterano
+25,Futebol,Serie A (Italia),Gols,ATIVA,,imagem-veterano
+26,Futebol,Serie A (Italia),Resultado (vencedor),ATIVA,,imagem-veterano
+27,Futebol,Serie A (Italia),Handicap,ATIVA,,imagem-veterano
+28,Futebol,Serie A (Italia),Cartoes (apenas totais),ATIVA,,imagem-veterano
+29,Futebol,La Liga (Espanha),Chutes a gol,ATIVA,,imagem-veterano
+30,Futebol,La Liga (Espanha),Finalizacoes,ATIVA,,imagem-veterano
+31,Futebol,La Liga (Espanha),Escanteios,ATIVA,,imagem-veterano
+32,Futebol,La Liga (Espanha),Gols,ATIVA,,imagem-veterano
+33,Futebol,La Liga (Espanha),Resultado (vencedor),ATIVA,,imagem-veterano
+34,Futebol,La Liga (Espanha),Handicap,ATIVA,,imagem-veterano
+35,Futebol,La Liga (Espanha),Cartoes (apenas totais),ATIVA,,imagem-veterano
+36,Futebol,Champions League,Chutes a gol,ATIVA,,imagem-veterano
+37,Futebol,Champions League,Finalizacoes,ATIVA,,imagem-veterano
+38,Futebol,Champions League,Escanteios,ATIVA,,imagem-veterano
+39,Futebol,Champions League,Gols,ATIVA,,imagem-veterano
+40,Futebol,Champions League,Resultado (vencedor),ATIVA,,imagem-veterano
+41,Futebol,Champions League,Handicap,ATIVA,,imagem-veterano
+42,Futebol,Champions League,Cartoes (apenas totais),ATIVA,,imagem-veterano
+43,Futebol,Europa League,Chutes a gol,ATIVA,,imagem-veterano
+44,Futebol,Europa League,Finalizacoes,ATIVA,,imagem-veterano
+45,Futebol,Europa League,Escanteios,ATIVA,,imagem-veterano
+46,Futebol,Europa League,Gols,ATIVA,,imagem-veterano
+47,Futebol,Europa League,Resultado (vencedor),ATIVA,,imagem-veterano
+48,Futebol,Europa League,Handicap,ATIVA,,imagem-veterano
+49,Futebol,Europa League,Cartoes (apenas totais),ATIVA,,imagem-veterano
+50,Futebol,Holanda Eredivisie,Chutes a gol,ATIVA,,imagem-veterano
+51,Futebol,Holanda Eredivisie,Finalizacoes,ATIVA,,imagem-veterano
+52,Futebol,Holanda Eredivisie,Escanteios,ATIVA,,imagem-veterano
+53,Futebol,Holanda Eredivisie,Gols,ATIVA,,imagem-veterano
+54,Futebol,Holanda Eredivisie,Resultado (vencedor),ATIVA,,imagem-veterano
+55,Futebol,Holanda Eredivisie,Handicap,ATIVA,,imagem-veterano
+56,Futebol,Holanda Eredivisie,Cartoes (apenas totais),ATIVA,,imagem-veterano
+57,Futebol,Belgica Jupiler,Chutes a gol,ATIVA,,imagem-veterano
+58,Futebol,Belgica Jupiler,Finalizacoes,ATIVA,,imagem-veterano
+59,Futebol,Belgica Jupiler,Escanteios,ATIVA,,imagem-veterano
+60,Futebol,Belgica Jupiler,Gols,ATIVA,,imagem-veterano
+61,Futebol,Belgica Jupiler,Resultado (vencedor),ATIVA,,imagem-veterano
+62,Futebol,Belgica Jupiler,Handicap,ATIVA,,imagem-veterano
+63,Futebol,Belgica Jupiler,Cartoes (apenas totais),ATIVA,,imagem-veterano
+64,Futebol,Suica Super League,Chutes a gol,ATIVA,,imagem-veterano
+65,Futebol,Suica Super League,Finalizacoes,ATIVA,,imagem-veterano
+66,Futebol,Suica Super League,Escanteios,ATIVA,,imagem-veterano
+67,Futebol,Suica Super League,Gols,ATIVA,,imagem-veterano
+68,Futebol,Suica Super League,Resultado (vencedor),ATIVA,,imagem-veterano
+69,Futebol,Suica Super League,Handicap,ATIVA,,imagem-veterano
+70,Futebol,Suica Super League,Cartoes (apenas totais),ATIVA,,imagem-veterano
+71,Futebol,Turquia Super Lig,Chutes a gol,ATIVA,,imagem-veterano
+72,Futebol,Turquia Super Lig,Finalizacoes,ATIVA,,imagem-veterano
+73,Futebol,Turquia Super Lig,Escanteios,ATIVA,,imagem-veterano
+74,Futebol,Turquia Super Lig,Gols,ATIVA,,imagem-veterano
+75,Futebol,Turquia Super Lig,Resultado (vencedor),ATIVA,,imagem-veterano
+76,Futebol,Turquia Super Lig,Handicap,ATIVA,,imagem-veterano
+77,Futebol,Turquia Super Lig,Cartoes (apenas totais),ATIVA,,imagem-veterano
+78,Futebol,Portugal Primeira Liga,Chutes a gol,ATIVA,,imagem-veterano
+79,Futebol,Portugal Primeira Liga,Finalizacoes,ATIVA,,imagem-veterano
+80,Futebol,Portugal Primeira Liga,Escanteios,ATIVA,,imagem-veterano
+81,Futebol,Portugal Primeira Liga,Gols,ATIVA,,imagem-veterano
+82,Futebol,Portugal Primeira Liga,Resultado (vencedor),ATIVA,,imagem-veterano
+83,Futebol,Portugal Primeira Liga,Handicap,ATIVA,,imagem-veterano
+84,Futebol,Portugal Primeira Liga,Cartoes (apenas totais),ATIVA,,imagem-veterano
+85,Futebol,Japao J-League,Chutes a gol,ATIVA,,imagem-veterano
+86,Futebol,Japao J-League,Finalizacoes,ATIVA,,imagem-veterano
+87,Futebol,Japao J-League,Escanteios,ATIVA,,imagem-veterano
+88,Futebol,Japao J-League,Gols,ATIVA,,imagem-veterano
+89,Futebol,Japao J-League,Resultado (vencedor),ATIVA,,imagem-veterano
+90,Futebol,Japao J-League,Handicap,ATIVA,,imagem-veterano
+91,Futebol,Japao J-League,Cartoes (apenas totais),ATIVA,,imagem-veterano
+92,Futebol,Australia A-League,Chutes a gol,BLOQUEADA,A-League mantida bloqueada por decisao operacional,usuario
+93,Futebol,Australia A-League,Finalizacoes,BLOQUEADA,A-League mantida bloqueada por decisao operacional,usuario
+94,Futebol,Australia A-League,Escanteios,BLOQUEADA,A-League mantida bloqueada por decisao operacional,usuario
+95,Futebol,Australia A-League,Gols,BLOQUEADA,A-League mantida bloqueada por decisao operacional,usuario
+96,Futebol,Australia A-League,Resultado (vencedor),BLOQUEADA,A-League mantida bloqueada por decisao operacional,usuario
+97,Futebol,Australia A-League,Handicap,BLOQUEADA,A-League mantida bloqueada por decisao operacional,usuario
+98,Futebol,Australia A-League,Cartoes (apenas totais),BLOQUEADA,A-League mantida bloqueada por decisao operacional,usuario
+99,Basquete,NBA (EUA),Totais de Pontos (Over/Under),ATIVA,,imagem-veterano
+100,Basquete,NBA (EUA),Handicap Asiatico,ATIVA,,imagem-veterano
+101,Basquete,NBA (EUA),Pontos por equipe,ATIVA,,imagem-veterano
+102,Basquete,NBA (EUA),Resultado (vencedor),ATIVA,,imagem-veterano
+103,Basquete,NBA (EUA),Quarto e Periodos (1,2 e 3),ATIVA,,imagem-veterano
+104,Basquete,WNBA (feminina),Totais de Pontos (Over/Under),ATIVA,,imagem-veterano
+105,Basquete,WNBA (feminina),Handicap Asiatico,ATIVA,,imagem-veterano
+106,Basquete,WNBA (feminina),Pontos por equipe,ATIVA,,imagem-veterano
+107,Basquete,WNBA (feminina),Resultado (vencedor),ATIVA,,imagem-veterano
+108,Basquete,WNBA (feminina),Quarto e Periodos (1,2 e 3),ATIVA,,imagem-veterano
+109,Basquete,NCAA (Universitario EUA),Totais de Pontos (Over/Under),ATIVA,,imagem-veterano
+110,Basquete,NCAA (Universitario EUA),Handicap Asiatico,ATIVA,,imagem-veterano
+111,Basquete,NCAA (Universitario EUA),Pontos por equipe,ATIVA,,imagem-veterano
+112,Basquete,NCAA (Universitario EUA),Resultado (vencedor),ATIVA,,imagem-veterano
+113,Basquete,NCAA (Universitario EUA),Quarto e Periodos (1,2 e 3),ATIVA,,imagem-veterano
+114,Basquete,Euroliga,Totais de Pontos (Over/Under),ATIVA,,imagem-veterano
+115,Basquete,Euroliga,Handicap Asiatico,ATIVA,,imagem-veterano
+116,Basquete,Euroliga,Pontos por equipe,ATIVA,,imagem-veterano
+117,Basquete,Euroliga,Resultado (vencedor),ATIVA,,imagem-veterano
+118,Basquete,Euroliga,Quarto e Periodos (1,2 e 3),ATIVA,,imagem-veterano
+119,Basquete,Liga ACB (Espanha),Totais de Pontos (Over/Under),ATIVA,,imagem-veterano
+120,Basquete,Liga ACB (Espanha),Handicap Asiatico,ATIVA,,imagem-veterano
+121,Basquete,Liga ACB (Espanha),Pontos por equipe,ATIVA,,imagem-veterano
+122,Basquete,Liga ACB (Espanha),Resultado (vencedor),ATIVA,,imagem-veterano
+123,Basquete,Liga ACB (Espanha),Quarto e Periodos (1,2 e 3),ATIVA,,imagem-veterano
+124,Basquete,Ligas Asiaticas (Coreia/Japao/China),Totais de Pontos (Over/Under),ATIVA,,imagem-veterano
+125,Basquete,Ligas Asiaticas (Coreia/Japao/China),Handicap Asiatico,ATIVA,,imagem-veterano
+126,Basquete,Ligas Asiaticas (Coreia/Japao/China),Pontos por equipe,ATIVA,,imagem-veterano
+127,Basquete,Ligas Asiaticas (Coreia/Japao/China),Resultado (vencedor),ATIVA,,imagem-veterano
+128,Basquete,Ligas Asiaticas (Coreia/Japao/China),Quarto e Periodos (1,2 e 3),ATIVA,,imagem-veterano
+129,GLOBAL,GLOBAL,Lucro minimo,ATIVA,Minimo de margem/lucro percentual para aprovar = 2.5%,usuario
+130,GLOBAL,GLOBAL,Tempo minimo para inicio,ATIVA,Nao aceitar jogos com menos de 10 minutos para comecar,usuario
+131,GLOBAL,GLOBAL,Filtro historico calibracao (Cash Out/Reembolsado),ATIVA,Ignorar linhas Cash Out e Reembolsado em base historica para calibrar regras,usuario
+132,GLOBAL,GLOBAL,Equivalencia de periodo/escopo,ATIVA,Exigir mesmo periodo/escopo entre lados (1T vs 1T; Mapa 1 vs Mapa 1),usuario
+133,eSports,GLOBAL,Mapa consistente entre lados,ATIVA,Bloquear combinacao com mapas diferentes entre lados,usuario
+134,eSports,GLOBAL,Metrica objetiva consistente,ATIVA,Exigir mesma metrica objetiva entre lados (Barao com Barao; Torres com Torres),usuario

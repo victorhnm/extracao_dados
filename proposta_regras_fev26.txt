@@ -1,0 +1,62 @@
+PROPOSTA DE AJUSTE DE REGRAS - REVISAO (AGUARDANDO APROVACAO)
+Fonte analisada: OPERAÇÃO FEVEREIRO 26 - CONTROLE.pdf
+Status: SOMENTE PROPOSTA (nao aplicada)
+
+RESUMO DA LEITURA
+- Ocorrencias de FUMO identificadas: 8
+- Coluna CASA_STATUS esta inconsistente (conforme observado)
+- Casos com maior risco operacional observados:
+  1) eSports com periodo/mapa desencontrado entre lados
+  2) registros de Cash Out/Reembolsado misturados (ruido para calibracao)
+  3) Basquete com props de jogador compostas (alta variancia)
+
+REGRAS QUE PERMANECEM (JA APROVADAS)
+- Margem/lucro minimo: 2.5%
+- Tempo minimo para inicio: 10 minutos
+- A-League: BLOQUEADA
+
+PROPOSTAS NOVAS (PARA APROVACAO)
+
+[GLOBAL]
+1) Ignorar linhas com status Cash Out e Reembolsado para calibrar/retroalimentar regras.
+   - Motivo: nao representam desfecho puro de arbitragem executada.
+= realmente não precisa considerar elas
+2) Exigir igualdade de periodo/escopo entre lados.
+   - Exemplo valido: 1o tempo vs 1o tempo, Mapa 1 vs Mapa 1, Time A total vs Time A total.
+   - Motivo: reduz erros de montagem e exposicao nao coberta.
+= acho válido, ainda sou novo, não sei se isso travaria uma oportunidade, mas vou alimentando e vamos ver
+[E-SPORTS]
+3) Bloquear arbitragem com mapas diferentes entre lados (ex.: Mapa 1 vs Mapa 2).
+   - Motivo: encontrado caso com FUMO nesse padrao.
+= válido, porém também não sei se existe alguma ressalva...
+4) Exigir mesma metrica objetiva entre lados (Barao com Barao, Torres com Torres, etc.).
+   - Motivo: evita comparacao de mercados nao equivalentes.
+= válido
+5) Bloquear mercados ultra-especificos de alta variancia (ex.: placar exato em eSports).
+   - Motivo: historico mais sujeito a erro operacional e variacao alta.
+= não válido, as vezes aparece sim (nao crie essa regra)
+[FUTEBOL]
+6) Manter somente ligas/mercados do quadro-base (imagem do veterano), com A-League bloqueada.
+   - Motivo: alinhamento com sua diretriz de simplificacao.
+= valido
+7) Bloquear mercados do tipo Exatos/Exatamente.
+   - Motivo: maior risco de mismatch operacional (historico com sinais de erro).
+= não valido
+[BASQUETE]
+8) Restringir props de jogador compostas (PRA, Reb+Ast, 3PT jogador, etc.).
+   - Motivo: maior incidencia de operacoes sensiveis/volateis no historico.
+= nao valido
+9) Priorizar mercados estruturais do quadro-base:
+   - Totais de Pontos (Over/Under)
+   - Handicap Asiatico
+   - Pontos por equipe
+   - Resultado (Vencedor)
+   - Quarto & Periodos (1, 2 e 3)
+= não há necessidade de priorizar
+IMPACTO ESPERADO (SE APROVADO)
+- Menos FUMO por erro de combinacao.
+- Menos ruido no aprendizado das regras.
+- Menor volume, porem maior consistencia operacional.
+
+DECISAO PENDENTE
+- Aguardando sua aprovacao para aplicar no AGENTS.md, SKILL.md e regras_db.csv.
